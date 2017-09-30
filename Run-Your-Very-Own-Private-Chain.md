@@ -14,5 +14,8 @@ $ brew upgrade
 $ brew tap ethereum/ethereum
 $ brew install ethereum 
 ```
+2. Download Ethereum Wallet 
 
+Go to -> 
+Press<b> Download </b> and let it download. 
 
