@@ -14,8 +14,21 @@ $ brew upgrade
 $ brew tap ethereum/ethereum
 $ brew install ethereum 
 ```
-2. Download Ethereum Wallet 
+2. Download Mist Ethereum Wallet 
 
-Go to -> 
+Go to -> https://github.com/ethereum/mist/releases
 Press<b> Download </b> and let it download. 
+Save it somewhere that is easily accessible. 
+
+### Step 2 - Initializing Your Private Chain
+1. Create a new directory somewhere accessible and call it private_chain_tutorial
+2. Go to and download the <b>genesis.json</b> file 
+3. Using the Command Prompt, navigate into your new folder. List the files. The only file
+in the directory should be the genesis.json file. 
+```
+$ cd Documents/private_chain_tutorial
+$ ls 
+genesis.json
+```
+
 
