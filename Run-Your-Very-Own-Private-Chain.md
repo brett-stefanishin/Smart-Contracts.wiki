@@ -30,5 +30,9 @@ $ cd Documents/private_chain_tutorial
 $ ls 
 genesis.json
 ```
+Once you have successfully navigated to your new directory, you can then initialize your private chain by using the following command:
+```
+$ 
+```
 
 
