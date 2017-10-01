@@ -38,6 +38,28 @@ This will then initialize a directory for your private chain.
 ### Step 3 - Open Ethereum Wallet and Begin Mining 
 To open your Ethereum Wallet on a private chain, open a new console (while keeping your private chain active) and enter the following command: 
 ```
-$ /Applications/Ethereum\ Wallet.app /Contents/MacOS\Ethereum\ Wallet --rpc /User/%User%/Documents/private_chain_tutorial/chain/geth.ipc
+$ /Applications/Ethereum\ Wallet.app /Contents/MacOS\Ethereum\ Wallet --rpc /User/Brett/Documents/private_chain_tutorial/chain/geth.ipc
 ```
+Now that your Ethereum Wallet client is open, make a new account and give it a password. Once you have created your account you can begin to mine for Ether on your private blockchain.
+```
+$ geth attach ipc:/Users/Brett/Documents/private_chain_tutorial/chain/geth.ipc
+Welcome to the Geth JavaScript console!
 
+instance: Geth/v1.6.7-stable-ab5646c5/darwin-amd64/go1.9
+ modules: admin:1.0 debug:1.0 eth:1.0 miner:1.0 net:1.0 personal:1.0 rpc:1.0 txpool:1.0 web3:1.0
+
+> miner.start();
+null
+```
+If the miner is returning ```null``` it means that you have successfully set up a miner. 
+
+### Step 4 - Completion and Stop Miner
+Congrats! You can now check your Mist Ethereum Client to see that you have begun to mine Ether from your private chain. You can then use this Ether to interact with contracts in your Mist client. 
+Once you would like to stop your private chain you can stop the mining process by adding the following command in your Geth console.
+```
+> miner.stop
+true 
+```
+If the console returns true it means that you have successfully stopped the miner. 
+
+_Note that the Ether mined from your private chain is not real Ether and is used for testing and development purposes._
