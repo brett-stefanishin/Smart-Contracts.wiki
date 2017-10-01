@@ -1,4 +1,4 @@
-#### Welcome to Brett's Solidity Smart Contract Wiki
+## Welcome to Brett's Solidity Smart Contract Wiki
 
 ![](https://i.imgur.com/ONh60rb.jpg)
 
