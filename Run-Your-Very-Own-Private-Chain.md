@@ -58,7 +58,7 @@ If the miner is returning ```null``` it means that you have successfully set up 
 Congrats! You can now check your Mist Ethereum Client to see that you have begun to mine Ether from your private chain. You can then use this Ether to interact with contracts in your Mist client. 
 Once you would like to stop your private chain you can stop the mining process by adding the following command in your Geth console.
 ```
-> miner.stop
+> miner.stop()
 true 
 ```
 If the console returns true it means that you have successfully stopped the miner. 
