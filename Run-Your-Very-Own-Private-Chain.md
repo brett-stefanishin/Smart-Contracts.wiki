@@ -32,7 +32,12 @@ genesis.json
 ```
 Once you have successfully navigated to your new directory, you can then initialize your private chain by using the following command:
 ```
-$ 
+$ geth --datadir=./chain/ init genesis.json 
 ```
-
+This will then initialize a directory for your private chain. 
+### Step 3 - Open Ethereum Wallet and Begin Mining 
+To open your Ethereum Wallet on a private chain, open a new console (while keeping your private chain active) and enter the following command: 
+```
+$ /Applications/Ethereum\ Wallet.app /Contents/MacOS\Ethereum\ Wallet --rpc /User/%User%/Documents/private_chain_tutorial/chain/geth.ipc
+```
 
