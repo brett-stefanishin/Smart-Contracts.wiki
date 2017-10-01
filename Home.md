@@ -6,3 +6,4 @@ This wiki is designed to outline some finer points of my contracts and detail so
 
 ### Table of Contents
 1. Run Your Very Own Private Chain
+2. Deploy Contracts using Mist Client 
