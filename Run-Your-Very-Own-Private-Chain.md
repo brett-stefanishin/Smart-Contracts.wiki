@@ -1,3 +1,4 @@
+## Mac OSX Installation and Setup
 ### Introduction
 Welcome to the Ethereum Private Node Setup Guide, here you will learn how to run your own private Ethereum blockchain right from your Mac!
 
